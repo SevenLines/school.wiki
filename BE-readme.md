@@ -26,4 +26,4 @@
 запроса происходит в соответствии с прописанной в коде логикой.</p>
 
 <h2 align="center">Структура базы данных</h2>
-![](https://raw.githubusercontent.com/manInit/school/main/back/src/main/resources/images/db_schema_structure.png)
+![schema](https://raw.githubusercontent.com/manInit/school/main/back/src/main/resources/images/db_schema_structure.png)
