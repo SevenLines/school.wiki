@@ -43,6 +43,6 @@
 </ul>
 
 <h2 align="center">Структура базы данных</h2>
-<img src=".\src\main\resources\images\db_schema_structure.png" alt="Структура базы данных">
+<img src=".\back\src\main\resources\images\db_schema_structure.png" alt="Структура базы данных">
 
 
